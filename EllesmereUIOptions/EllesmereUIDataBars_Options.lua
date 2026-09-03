@@ -3044,6 +3044,7 @@ initFrame:SetScript("OnEvent", function(self)
                       end },
                     MkToggle("Mail Alert", "showMail"),
                     MkToggle("Resting Icon", "showResting"),
+                    MkToggle("Lockout Details", "lockoutDetails", "Shows difficulty and boss progress for saved raid lockouts in the tooltip."),
                 }
             elseif b.type == "combat" then
                 typeRows = {
